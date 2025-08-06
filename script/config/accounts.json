@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "name": "账号1",
+    "platform": "xiaohongshu",
+    "cookies": "a1=1987a9ed9b8de11xlakapapjbmempg0uce147kh7d50000223082; webId=qpelsqp25rgwut4gxgwnwchqx9eg5twb; xsecappid=xhs-pc-web; web_session=040069b90b9b1926fbf2355ca73a4ba6216115;",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",
+    "proxy": "",
+    "status": "active",
+    "last_active": "",
+    "notes": "Session: session.1753491524892326758132"
+  },
+  {
+    "id": 2,
+    "name": "账号2",
+    "platform": "xiaohongshu",
+    "cookies": "a1=1987a9f61eaazs812zzm5qg2pzcv3kuomqv295pld50000631517; webId=lqobp4cad3oecxrrouni3rrkfyj8r2yl; xsecappid=xhs-pc-web; web_session=040069b90b900c68ffa61e5ca73a4bb5247c0a;",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",
+    "proxy": "",
+    "status": "active",
+    "last_active": "",
+    "notes": "Session: session.1753491470307631200284"
+  },
+  {
+    "id": 3,
+    "name": "账号3",
+    "platform": "xiaohongshu",
+    "cookies": "a1=1987a9f3bcf11qx78r7br2sntqor8qupcgg3tcaog50000318089; webId=6dc0ob6o8izwodsu0i35z867oazh8y5s; xsecappid=xhs-pc-web; web_session=040069b90b94d75cd8f9045ca73a4b1113bf9b;",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",
+    "proxy": "",
+    "status": "active",
+    "last_active": "",
+    "notes": "Session: session.1753491508709320684649"
+  },
+  {
+    "id": 4,
+    "name": "账号4",
+    "platform": "xiaohongshu",
+    "cookies": "a1=1987a9f09d9znv5dy8581ehqfeidwmo41x6ujvr8i50000338721; webId=iwfaakvae7wzmb21c3v7zgco6khidl3l; xsecappid=xhs-pc-web; web_session=040069b90b8e293c7bc4325ca73a4b2538b13a;",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",
+    "proxy": "",
+    "status": "active",
+    "last_active": "",
+    "notes": ""
+  },
+  {
+    "id": 5,
+    "name": "账号5",
+    "platform": "xiaohongshu",
+    "cookies": "a1=1987a9eedf4b0kudc417u5418slwrvafpz2zp452g50000243426; webId=910js1wckuz2n4y9qspwf1qsplr73t2c; xsecappid=xhs-pc-web; web_session=040069b90b910068fe87325ca73a4baad34c3a;",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",
+    "proxy": "",
+    "status": "active",
+    "last_active": "",
+    "notes": ""
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "profile_id": "profile_001",
+    "fingerprint": {
+      "os": "Windows 10",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "resolution": "1920x1080",
+      "timezone": "Asia/Shanghai",
+      "language": "zh-CN,zh;q=0.9",
+      "webgl_vendor": "Google Inc. (NVIDIA)",
+      "webgl_renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "canvas_fingerprint": "random_001"
+    },
+    "proxy": {
+      "type": "http",
+      "host": "127.0.0.1",
+      "port": "8001",
+      "username": "",
+      "password": ""
+    }
+  },
+  {
+    "profile_id": "profile_002",
+    "fingerprint": {
+      "os": "macOS Monterey",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "resolution": "1440x900",
+      "timezone": "Asia/Tokyo",
+      "language": "zh-CN,en;q=0.9",
+      "webgl_vendor": "Apple Inc.",
+      "webgl_renderer": "Apple GPU",
+      "canvas_fingerprint": "random_002"
+    },
+    "proxy": {
+      "type": "http",
+      "host": "127.0.0.1",
+      "port": "8002",
+      "username": "",
+      "password": ""
+    }
+  },
+  {
+    "profile_id": "profile_003",
+    "fingerprint": {
+      "os": "Windows 11",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36",
+      "resolution": "1366x768",
+      "timezone": "Asia/Singapore",
+      "language": "zh-CN,zh;q=0.8,en;q=0.7",
+      "webgl_vendor": "Google Inc. (AMD)",
+      "webgl_renderer": "ANGLE (AMD, AMD Radeon RX 6600 Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "canvas_fingerprint": "random_003"
+    },
+    "proxy": {
+      "type": "http",
+      "host": "127.0.0.1",
+      "port": "8003",
+      "username": "",
+      "password": ""
+    }
+  },
+  {
+    "profile_id": "profile_004",
+    "fingerprint": {
+      "os": "Ubuntu 20.04",
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "resolution": "1600x900",
+      "timezone": "Asia/Seoul",
+      "language": "zh-CN,ko;q=0.9,en;q=0.8",
+      "webgl_vendor": "Mesa",
+      "webgl_renderer": "Mesa DRI Intel(R) UHD Graphics 620 (KBL GT2)",
+      "canvas_fingerprint": "random_004"
+    },
+    "proxy": {
+      "type": "http",
+      "host": "127.0.0.1",
+      "port": "8004",
+      "username": "",
+      "password": ""
+    }
+  },
+  {
+    "profile_id": "profile_005",
+    "fingerprint": {
+      "os": "Windows 10",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.0.0 Safari/537.36",
+      "resolution": "1280x720",
+      "timezone": "Asia/Hong_Kong",
+      "language": "zh-HK,zh;q=0.9,en;q=0.8",
+      "webgl_vendor": "Google Inc. (Intel)",
+      "webgl_renderer": "ANGLE (Intel, Intel(R) UHD Graphics 630 Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "canvas_fingerprint": "random_005"
+    },
+    "proxy": {
+      "type": "http",
+      "host": "127.0.0.1",
+      "port": "8005",
+      "username": "",
+      "password": ""
+    }
+  }
+]

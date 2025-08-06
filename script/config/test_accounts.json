@@ -1,0 +1,97 @@
+[
+  {
+    "profile_id": "xhs_test_001",
+    "bit_browser_profile_id": "profile_001",
+    "username": "test_account_1",
+    "status": "active",
+    "last_used": 0,
+    "cooldown": 1800,
+    "notes": "测试账号1 - 美妆博主人设",
+    "tags": [
+      "美妆",
+      "护肤",
+      "化妆品"
+    ],
+    "interaction_limits": {
+      "daily_likes": 50,
+      "daily_comments": 20,
+      "daily_follows": 10
+    }
+  },
+  {
+    "profile_id": "xhs_test_002",
+    "bit_browser_profile_id": "profile_002",
+    "username": "test_account_2",
+    "status": "active",
+    "last_used": 0,
+    "cooldown": 1800,
+    "notes": "测试账号2 - 穿搭时尚人设",
+    "tags": [
+      "穿搭",
+      "时尚",
+      "搭配"
+    ],
+    "interaction_limits": {
+      "daily_likes": 45,
+      "daily_comments": 18,
+      "daily_follows": 8
+    }
+  },
+  {
+    "profile_id": "xhs_test_003",
+    "bit_browser_profile_id": "profile_003",
+    "username": "test_account_3",
+    "status": "active",
+    "last_used": 0,
+    "cooldown": 1800,
+    "notes": "测试账号3 - 生活分享人设",
+    "tags": [
+      "生活",
+      "美食",
+      "旅行"
+    ],
+    "interaction_limits": {
+      "daily_likes": 40,
+      "daily_comments": 15,
+      "daily_follows": 12
+    }
+  },
+  {
+    "profile_id": "xhs_test_004",
+    "bit_browser_profile_id": "profile_004",
+    "username": "test_account_4",
+    "status": "active",
+    "last_used": 0,
+    "cooldown": 1800,
+    "notes": "测试账号4 - 健身运动人设",
+    "tags": [
+      "健身",
+      "运动",
+      "减肥"
+    ],
+    "interaction_limits": {
+      "daily_likes": 35,
+      "daily_comments": 12,
+      "daily_follows": 6
+    }
+  },
+  {
+    "profile_id": "xhs_test_005",
+    "bit_browser_profile_id": "profile_005",
+    "username": "test_account_5",
+    "status": "active",
+    "last_used": 0,
+    "cooldown": 1800,
+    "notes": "测试账号5 - 数码科技人设",
+    "tags": [
+      "数码",
+      "科技",
+      "手机"
+    ],
+    "interaction_limits": {
+      "daily_likes": 30,
+      "daily_comments": 10,
+      "daily_follows": 5
+    }
+  }
+]

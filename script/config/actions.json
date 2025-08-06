@@ -1,0 +1,49 @@
+{
+  "like": {
+    "enabled": true,
+    "probability": 0.8,
+    "delay_range": [
+      1,
+      3
+    ]
+  },
+  "comment": {
+    "enabled": true,
+    "probability": 0.6,
+    "delay_range": [
+      2,
+      5
+    ],
+    "templates": [
+      "太棒了！{emoji}",
+      "好厉害！{emoji}",
+      "学到了{emoji}",
+      "收藏了{emoji}",
+      "赞一个{emoji}"
+    ],
+    "emojis": [
+      "👍",
+      "❤️",
+      "😍",
+      "🔥",
+      "💯",
+      "✨"
+    ]
+  },
+  "follow": {
+    "enabled": true,
+    "probability": 0.3,
+    "delay_range": [
+      1,
+      2
+    ]
+  },
+  "share": {
+    "enabled": false,
+    "probability": 0.1,
+    "delay_range": [
+      1,
+      2
+    ]
+  }
+}
